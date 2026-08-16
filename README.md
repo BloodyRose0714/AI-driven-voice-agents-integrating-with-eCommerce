@@ -1,3 +1,5 @@
+
+
 # Voice First Digital Shopping Assistant
 
 Nivx AI is voice first digital shopping assistant for small and mid size ecommerce businesses.
@@ -32,7 +34,7 @@ Used Multiple Multi Modal LLMs like Gemini Pro, Gemini Vision, OpenAI, and best 
 
 4. Rename env.example to .env and fill all env variables
 
-5. run pnpm dev and open localhost:3000
+5. run pnpm dev and open http://localhost:3000
 
 ## Running With DOcker
 
